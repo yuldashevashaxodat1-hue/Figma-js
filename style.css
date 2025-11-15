@@ -1,0 +1,197 @@
+body {
+  font-family: sans-serif;
+}
+
+header {
+  margin-top: -8px;
+  background-color: black;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+
+.logo {
+  color: white;
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+  margin-left: 50px;
+}
+
+.hero1 {
+  padding: 0 130px;
+  background-color: black;
+  margin-top: -28px;
+  height: 600px;
+}
+
+.hero1-text-h3 {
+  margin-top: -30px;
+  color: #333;
+  font-size: 12px;
+}
+
+.hero1-text-h2 {
+  margin-top: 100px;
+  color: white;
+  font-size: 60px;
+}
+
+.hero1-text-p {
+  color: white;
+  margin-top: 30px;
+}
+
+.hero1-text-btn {
+  padding: 10px 40px;
+  background-color: #d87d4a;
+  color: white;
+  border: none;
+  font-size: 15px;
+  margin-top: 50px;
+}
+
+.hero1-img {
+  width: 300px;
+  height: 400px;
+  margin-left: 900px;
+  margin-top: -350px;
+}
+.hero2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  margin: 150px 0;
+}
+
+.hero2-img {
+  background-color: #f1f1f1;
+  width: 300px;
+  height: 250px;
+  border-radius: 10px;
+  text-align: center;
+  position: relative;
+  transition: 0.3s ease;
+}
+
+
+
+.hero2-img img {
+  width: 120px;
+  height: auto;
+  margin-top: -50px;
+}
+
+.hero2-img h2 {
+  margin-top: 20px;
+  font-size: 18px;
+  letter-spacing: 2px;
+}
+
+.hero2-img a {
+  display: inline-block;
+  margin-top: 15px;
+  text-decoration: none;
+  color: gray;
+  font-weight: bold;
+  font-size: 13px;
+  letter-spacing: 1px;
+  transition: color 0.3s ease;
+}
+
+.hero2-img a span {
+  color: #d87d4a;
+  margin-left: 5px;
+}
+
+.hero2-img a:hover {
+  color: #d87d4a;
+}
+
+.hero3 {
+    background-color: #D87D4A;
+    border-radius: 10px;
+    margin: 100px auto;
+    width: 95%;
+    height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+.hero3-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    width: 100%;
+    padding: 0 60px;
+}
+
+.hero3-img {
+    height: 480px;
+    width: auto;
+    margin-top: 20px;
+}
+
+.hero3-text h2 {
+    font-size: 50px;
+}
+
+.hero3-text p {
+    font-size: 15px;
+    margin: 25px 0;
+    color: #ffffff;
+}
+
+.hero3-text button {
+    padding: 15px 35px;
+    background-color: black;
+    border: none;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.hero4 {
+    background-color: rgb(205, 205, 205);
+    border-radius: 10px;
+    margin: 60px auto;
+    width: 95%;
+    height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    overflow: hidden;
+    position: relative;
+}
+
+.hero4-text {
+    padding-left: 80px;
+}
+
+.hero4-text h2 {
+    font-size: 30px;
+    letter-spacing: 2px;
+    color: black;
+    margin-bottom: 20px;
+}
+
+.hero4-text button {
+    padding: 12px 30px;
+    background-color: #999;
+    border: 1px solid black;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+
+.hero4-img img {
+    height: 100%;
+    width: auto;
+}
